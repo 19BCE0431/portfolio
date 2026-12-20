@@ -1,4 +1,5 @@
 import { BetaAnalyticsDataClient } from "@google-analytics/data";
+import { clarityProjectId } from "../clarity";
 import { Resend } from "resend";
 
 type AnalyticsRow = {
@@ -413,8 +414,7 @@ async function fetchRows(
 }
 
 async function fetchClarityDigest(): Promise<ClarityDigest> {
-  const projectId =
-    process.env.NEXT_PUBLIC_CLARITY_PROJECT_ID?.trim() || "wswfgi70h5";
+  const projectId = clarityProjectId;
   const apiToken =
     process.env.CLARITY_API_TOKEN?.trim() ||
     process.env.MICROSOFT_CLARITY_API_TOKEN?.trim();

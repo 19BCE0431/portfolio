@@ -13,7 +13,6 @@ Add these locally in `.env.local` and in Vercel Project Settings before producti
 
 ```bash
 NEXT_PUBLIC_GA_MEASUREMENT_ID=G-KYQ1XELWXN
-NEXT_PUBLIC_CLARITY_PROJECT_ID=wswfgi70h5
 GA4_PROPERTY_ID=538116983
 GA4_SERVICE_ACCOUNT_JSON=
 CLARITY_API_TOKEN=
@@ -53,10 +52,10 @@ The JSON is a secret. Do not commit it. In Vercel, store it only as an encrypted
 
 ## Microsoft Clarity
 
-Create a Microsoft Clarity project, copy its project ID, and set `NEXT_PUBLIC_CLARITY_PROJECT_ID`.
+The portfolio uses Microsoft Clarity project `zvx7usrxm6`, configured in `app/lib/clarity.ts`.
 For automated Clarity rows in the daily email, generate a Data Export token in Clarity project settings and set `CLARITY_API_TOKEN`.
 
-Clarity is intentionally controlled by an environment variable so staging, local work, or future private pages can avoid behavior recording.
+Update the project ID in that file if the portfolio moves to another Clarity project.
 
 ## WhatsApp
 

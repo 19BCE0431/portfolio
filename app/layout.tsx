@@ -23,6 +23,7 @@ import "./styles/chrome.css";
 import "./styles/home.css";
 import "./styles/routes.css";
 import { profile } from "./data/portfolio";
+import { clarityProjectId } from "./lib/clarity";
 
 // The one serif in the system — used for a single emphasised phrase per
 // heading. Self-hosted by next/font, which the `font-src 'self'` CSP requires.
@@ -230,9 +231,6 @@ export default function RootLayout({
 }>) {
   const gaMeasurementId =
     process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || "G-KYQ1XELWXN";
-  const clarityProjectId =
-    process.env.NEXT_PUBLIC_CLARITY_PROJECT_ID || "wswfgi70h5";
-
   return (
     <html
       lang="en-IN"
