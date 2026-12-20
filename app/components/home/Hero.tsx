@@ -2,11 +2,10 @@
 
 import { motion, useReducedMotion, useScroll, useTransform } from "framer-motion";
 import { ArrowDown, Download, Sparkles } from "lucide-react";
-import Image from "next/image";
 import Link from "next/link";
 import { useRef } from "react";
 import { profile } from "../../data/portfolio";
-import { LineReveal, Magnetic, Tilt } from "../Kinetics";
+import { LineReveal, Magnetic } from "../Kinetics";
 
 const chips = [
   { label: "IIM Sirmaur", value: "MBA · 2025—27" },
@@ -104,23 +103,12 @@ export function Hero() {
           animate={{ opacity: 1, scale: 1, filter: "blur(0px)" }}
           transition={{ duration: 1.3, delay: 0.35, ease: [0.16, 1, 0.3, 1] }}
         >
-          <Tilt className="hero-portrait" max={6}>
-            <div className="hero-portrait-frame">
-              <Image
-                src={profile.portrait}
-                alt={profile.portraitAlt}
-                fill
-                priority
-                sizes="(max-width: 900px) 84vw, 40vw"
-              />
-              <div className="hero-portrait-scrim" aria-hidden="true" />
-              <div className="hero-portrait-scan" aria-hidden="true" />
-              <div className="hero-portrait-caption">
-                <strong>Mohit Sai Krishna</strong>
-                <small>Product · Strategy · Applied AI</small>
-              </div>
-            </div>
-          </Tilt>
+          <div className="hero-identity" aria-label="Product, strategy and applied AI">
+            <span className="hero-identity-kicker">THE WORK</span>
+            <strong>Ideas into<br /><em>decisions.</em></strong>
+            <span className="hero-identity-line" aria-hidden="true" />
+            <small>Product · Strategy · Applied AI</small>
+          </div>
 
           <ul className="hero-chips">
             {chips.map((chip, index) => (

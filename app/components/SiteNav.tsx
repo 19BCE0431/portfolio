@@ -18,7 +18,6 @@ const links = [
 const menuLinks = [
   ...links,
   { label: "Tools", href: "/tools", id: "tools" },
-  { label: "Life", href: "/life", id: "life" },
 ];
 
 export function SiteNav() {

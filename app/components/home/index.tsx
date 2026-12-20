@@ -3,7 +3,6 @@ import { credibilityMarkers } from "../../data/portfolio";
 import { Marquee } from "../Kinetics";
 import { Capabilities } from "./Capabilities";
 import { Hero } from "./Hero";
-import { LifeStrip } from "./LifeStrip";
 import { Statement } from "./Statement";
 import { Timeline } from "./Timeline";
 import { WorkScene } from "./WorkScene";
@@ -21,7 +20,6 @@ export function HomeExperience({ journalPosts }: { journalPosts: JournalPost[] }
       <Capabilities />
       <Timeline />
       <Writing posts={journalPosts} />
-      <LifeStrip />
     </main>
   );
 }

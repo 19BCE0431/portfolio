@@ -32,12 +32,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: 0.75,
     },
-    {
-      url: `${siteUrl}/life`,
-      lastModified: now,
-      changeFrequency: "monthly",
-      priority: 0.55,
-    },
   ];
 
   const archiveRoutes: MetadataRoute.Sitemap = archiveProjects.map((project) => ({

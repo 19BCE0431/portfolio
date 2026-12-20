@@ -129,7 +129,6 @@ const personJsonLd = {
   name: profile.name,
   alternateName: profile.shortName,
   url: siteUrl,
-  image: `${siteUrl}${profile.portrait}`,
   jobTitle: "MBA Candidate",
   description:
     "MBA candidate at IIM Sirmaur (Batch 2025-27, top 10% academic standing) with a Computer Science and Data Science foundation from VIT Vellore and applied AI experience at BigHaat. Works at the intersection of product strategy, marketing, business analytics, and AI-enabled systems.",

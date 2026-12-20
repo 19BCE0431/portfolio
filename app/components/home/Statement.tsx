@@ -1,9 +1,8 @@
 "use client";
 
 import { Mail } from "lucide-react";
-import Image from "next/image";
 import { profile } from "../../data/portfolio";
-import { CountUp, Parallax, Reveal, ScrollCopy, Spotlight } from "../Kinetics";
+import { CountUp, Reveal, ScrollCopy, Spotlight } from "../Kinetics";
 
 const signals = [
   { value: 10, suffix: "%", prefix: "Top ", label: "Academic standing", note: "IIM Sirmaur, Batch 2025-26" },
@@ -54,18 +53,6 @@ export function Statement() {
             </Reveal>
           </div>
 
-          <Parallax className="statement-media" distance={46}>
-            <div className="statement-media-frame">
-              <Image
-                src={profile.photoSlots[0].src}
-                alt="IIM Sirmaur campus in the rain"
-                width={720}
-                height={900}
-                sizes="(max-width: 980px) 90vw, 32vw"
-              />
-              <span>{profile.photoSlots[0].label}</span>
-            </div>
-          </Parallax>
         </div>
 
         <div className="signals">
