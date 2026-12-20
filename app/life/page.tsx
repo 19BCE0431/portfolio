@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowLeft, ArrowUpRight } from "lucide-react";
-import { Footer } from "../components/Footer";
+import { ArrowLeft } from "lucide-react";
 import { HeadingReveal } from "../components/HeadingReveal";
 import { LifeGallery } from "../components/LifeGallery";
 import { Reveal } from "../components/Reveal";
@@ -100,13 +99,6 @@ export default function LifePage() {
                       </div>
                     ))}
                   </div>
-                  <Link
-                    href="/#contact"
-                    className="interactive-underline mt-6 inline-flex items-center gap-2 text-[0.95rem] font-medium text-[var(--foreground)]"
-                  >
-                    Start a conversation
-                    <ArrowUpRight className="h-4 w-4 text-[var(--muted)]" />
-                  </Link>
                 </div>
                 <figure className="editorial-panel motion-surface overflow-hidden p-2">
                   <div className="relative aspect-[1.55] overflow-hidden rounded-[6px] bg-[var(--surface-cool)]">
@@ -135,7 +127,7 @@ export default function LifePage() {
           />
         </section>
       </main>
-      <Footer />
+
     </>
   );
 }

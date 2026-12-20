@@ -200,7 +200,7 @@ const personJsonLd = {
     "Decision Support Systems",
     "Retail and Agri-commerce",
   ],
-  sameAs: [profile.linkedIn, profile.instagram].filter(Boolean),
+  sameAs: [profile.linkedIn].filter(Boolean),
 };
 
 const profilePageJsonLd = {

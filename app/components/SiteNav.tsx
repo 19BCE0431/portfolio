@@ -6,7 +6,6 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { useActiveSection } from "./ActiveSectionProvider";
-import { Magnetic } from "./Kinetics";
 
 const links = [
   { label: "Profile", href: "/#profile", id: "profile" },
@@ -112,12 +111,6 @@ export function SiteNav() {
           </div>
 
           <div className="nav-end">
-            <Magnetic strength={0.24} className="nav-cta-wrap">
-              <Link href="/#contact" className="btn btn-primary nav-cta">
-                Let&apos;s talk <ArrowUpRight aria-hidden="true" />
-              </Link>
-            </Magnetic>
-
             <button
               type="button"
               className={`nav-burger${open ? " is-open" : ""}`}
@@ -171,9 +164,6 @@ export function SiteNav() {
                   </li>
                 ))}
               </ul>
-              <Link href="/#contact" className="btn btn-primary nav-overlay-cta">
-                Let&apos;s talk <ArrowUpRight aria-hidden="true" />
-              </Link>
             </div>
           </motion.div>
         )}

@@ -23,7 +23,6 @@ import {
 import Link from "next/link";
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import type { AITool } from "../data/tools";
-import { Footer } from "./Footer";
 import { Reveal } from "./Reveal";
 import { SectionLabel } from "./SectionLabel";
 import { ToolRouteTracker } from "./ToolRouteTracker";
@@ -1426,7 +1425,7 @@ export function SipReadinessWorkspace({ tool }: { tool: AITool }) {
           </Reveal>
         </article>
       </main>
-      <Footer />
+
     </>
   );
 }

@@ -23,18 +23,14 @@ import {
 export const profile = {
   name: "Mohit Sai Krishna Peddakotla",
   shortName: "Mohit Sai Krishna",
-  email: "cm.mohhithh@gmail.com",
+  email: "mohitsai0135@gmail.com",
   location: "India",
   portrait: "/images/profile/profile-hero-01.jpg",
   portraitAlt:
     "Professional portrait of Mohit Sai Krishna Peddakotla, MBA candidate at IIM Sirmaur",
   resume: "/resume.pdf",
-  instagram:
-    "https://www.instagram.com/ms_krishna9?igsh=MW16emtlZ254cjd2cg%3D%3D&utm_source=qr",
   linkedIn: "https://www.linkedin.com/in/mohit-sai-krishna-peddakotla/",
   linkedInLabel: "LinkedIn",
-  whatsApp:
-    "https://wa.me/917680030135?text=Hi%20Mohit%2C%20I%20came%20across%20your%20portfolio%20and%20would%20like%20to%20connect.",
   photoSlots: [
     {
       id: "editorial",
@@ -58,7 +54,6 @@ export const navItems = [
   { label: "Resume", href: "/#resume", sectionId: "resume" },
   { label: "Notes", href: "/#notes", sectionId: "notes" },
   { label: "Life", href: "/#life", sectionId: "life" },
-  { label: "Contact", href: "/#contact", sectionId: "contact" },
 ];
 
 export const sectionNavItems = [
@@ -68,7 +63,6 @@ export const sectionNavItems = [
   { label: "Resume", shortLabel: "CV", href: "#resume", sectionId: "resume" },
   { label: "Notes", shortLabel: "Notes", href: "#notes", sectionId: "notes" },
   { label: "Life", shortLabel: "Life", href: "#life", sectionId: "life" },
-  { label: "Contact", shortLabel: "Hello", href: "#contact", sectionId: "contact" },
 ];
 
 export const heroMarkers = [

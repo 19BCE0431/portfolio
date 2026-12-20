@@ -12,7 +12,6 @@ import {
   SearchCheck,
   type LucideIcon,
 } from "lucide-react";
-import { Footer } from "../components/Footer";
 import { HeadingReveal } from "../components/HeadingReveal";
 import { Reveal } from "../components/Reveal";
 import { SectionLabel } from "../components/SectionLabel";
@@ -192,7 +191,7 @@ export default function ToolsIndexPage() {
           </div>
         </section>
       </main>
-      <Footer />
+
     </>
   );
 }

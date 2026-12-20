@@ -36,7 +36,6 @@ import {
   type ReactNode,
 } from "react";
 import type { AITool } from "../data/tools";
-import { Footer } from "./Footer";
 import { Reveal } from "./Reveal";
 import { SectionLabel } from "./SectionLabel";
 import { ToolRouteTracker } from "./ToolRouteTracker";
@@ -3423,7 +3422,7 @@ export function CaseWarRoomWorkspace({ tool }: { tool: AITool }) {
           )}
         </article>
       </main>
-      <Footer />
+
     </>
   );
 }

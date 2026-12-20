@@ -3,7 +3,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
-import { Footer } from "../../components/Footer";
 import { HeadingReveal } from "../../components/HeadingReveal";
 import { ProjectVisual } from "../../components/ProjectVisual";
 import { Reveal } from "../../components/Reveal";
@@ -332,7 +331,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
           </div>
         </article>
       </main>
-      <Footer />
+
     </>
   );
 }

@@ -3,7 +3,6 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Footer } from "../../components/Footer";
 import { HeadingReveal } from "../../components/HeadingReveal";
 import { CopyArticleLink } from "../../components/CopyArticleLink";
 import { Reveal } from "../../components/Reveal";
@@ -427,7 +426,7 @@ export default async function JournalDetailPage({ params }: JournalDetailProps) 
           </div>
         </article>
       </main>
-      <Footer />
+
     </>
   );
 }

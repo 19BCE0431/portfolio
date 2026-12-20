@@ -18,7 +18,6 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
 import { CaseWarRoomWorkspace } from "../../components/CaseWarRoomWorkspace";
-import { Footer } from "../../components/Footer";
 import { HeadingReveal } from "../../components/HeadingReveal";
 import { Reveal } from "../../components/Reveal";
 import { SectionLabel } from "../../components/SectionLabel";
@@ -468,7 +467,7 @@ export default async function ToolPage({ params }: ToolPageProps) {
           </Reveal>
         </article>
       </main>
-      <Footer />
+
     </>
   );
 }

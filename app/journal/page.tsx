@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { Footer } from "../components/Footer";
 import { HeadingReveal } from "../components/HeadingReveal";
 import { JournalExplorer } from "../components/JournalExplorer";
 import { Reveal } from "../components/Reveal";
@@ -86,7 +85,7 @@ export default function JournalPage() {
           <JournalExplorer posts={posts} categories={journalCategories} />
         </section>
       </main>
-      <Footer />
+
     </>
   );
 }

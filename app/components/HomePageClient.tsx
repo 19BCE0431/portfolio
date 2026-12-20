@@ -5,7 +5,6 @@ import {
   ArrowRight,
   ArrowUpRight,
   BookOpenText,
-  ChevronRight,
   Mail,
   MoveRight,
   Route,
@@ -1803,28 +1802,6 @@ function PersonalInterests() {
   );
 }
 
-function ClosingBridge() {
-  return (
-    <section className="section-shell py-10 md:py-16">
-      <Reveal>
-        <Link
-          href="#contact"
-          className="premium-link motion-surface group flex flex-col gap-5 rounded-[8px] border border-white/10 bg-white/[0.04] p-5 shadow-[0_30px_90px_rgba(0,0,0,0.4)] backdrop-blur transition hover:border-white/18 hover:bg-white/[0.08] md:flex-row md:items-center md:justify-between md:p-7"
-        >
-          <span className="max-w-[760px] text-[clamp(1.35rem,3.8vw,2.4rem)] font-semibold leading-[1.1]">
-            If you are building, hiring, discussing a market, or shaping a
-            product story, I would like the conversation to be useful.
-          </span>
-          <span className="inline-flex items-center gap-2 text-[0.95rem] font-medium text-[var(--muted-strong)]">
-            Contact
-            <ChevronRight className="h-4 w-4 transition group-hover:translate-x-1" />
-          </span>
-        </Link>
-      </Reveal>
-    </section>
-  );
-}
-
 export function HomePageClient({ journalPosts }: { journalPosts: JournalPost[] }) {
   return (
     <main className="relative">
@@ -1842,7 +1819,6 @@ export function HomePageClient({ journalPosts }: { journalPosts: JournalPost[] }
       <ReadingShelf />
       <StoryBridge {...storySpines[1]} />
       <PersonalInterests />
-      <ClosingBridge />
     </main>
   );
 }

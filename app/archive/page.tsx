@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { ArchiveExplorer } from "../components/ArchiveExplorer";
-import { Footer } from "../components/Footer";
 import { HeadingReveal } from "../components/HeadingReveal";
 import { Reveal } from "../components/Reveal";
 import { SectionLabel } from "../components/SectionLabel";
@@ -102,7 +101,7 @@ export default function ArchivePage() {
           <ArchiveExplorer projects={archiveProjects} />
         </section>
       </main>
-      <Footer />
+
     </>
   );
 }
